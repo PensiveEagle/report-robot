@@ -1,2 +1,2 @@
-def main() -> None:
-    print("Hello from report-robot!")
+def main():
+    import report_robot.__main__ as __main__
