@@ -64,7 +64,7 @@ with pdf_report.table(text_align=("LEFT", "RIGHT", "RIGHT")) as rev_by_reg_table
 pdf_report.ln(8)
         
 # Add Revenue by Region Chart
-pdf_report.image(name=chart_filepath, w=100)
+pdf_report.image(name=chart_filepath, h=100, w=pdf_report.epw, keep_aspect_ratio=True)
 pdf_report.ln(12)
 
 # Add Revenue by Product
