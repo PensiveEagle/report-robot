@@ -11,3 +11,6 @@ wheels/
 
 # Ruff
 .ruff_cache
+
+# Project files
+/public/charts
